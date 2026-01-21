@@ -1,0 +1,17 @@
+table{
+ width: 50%;
+  border-collapse: collapse;
+}
+th{
+    background: #1f2;
+    color:red;
+}
+body{
+    font-family: 'Times New Roman', Times, serif;
+    background-color: aqua;
+    padding: 30px;
+    background-image: url(../images/annie-spratt-fDghTk7Typw-unsplash.jpg);
+    background-size: cover;
+    background-position: center; 
+
+}
